@@ -1,0 +1,1 @@
+const VOICES=[{"id":"aaqib","name":"\u0639\u0627\u0642\u0628 \u0639\u0632\u064a\u0632","fajr":false},{"id":"adam","name":"\u0622\u062f\u0645","note":"\u0623\u0637\u0648\u0644\u060c \u0648\u0623\u062f\u0627\u0624\u0647 \u0623\u0628\u0637\u0623","fajr":false}];self.NOAYA=1;
